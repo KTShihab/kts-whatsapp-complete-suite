@@ -18,5 +18,5 @@ After that, updates arrive by themselves: SandFly checks installed scripts once 
 - WhatsApp installed (`com.whatsapp`, or WhatsApp Business `com.whatsapp.w4b`).
 - The permissions the script asks for: screen, actions, speech, input, dialogs, system.
 
-**Version:** 7.2
+**Version:** 7.3
 **Author:** Shihabudheen K.T
